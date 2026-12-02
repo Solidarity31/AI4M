@@ -1,0 +1,22 @@
+Lean 4.19.0 (6caaee842e94)
+mathlib: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Command: lake env lean -j1 NoThreeInLine7.lean
+Exit status: 0 (three linter warnings; no errors)
+
+'Grid7.check_spec' depends on axioms: [propext, Quot.sound]
+'Grid7.all_distinct_triples' depends on axioms: [propext, Quot.sound]
+'Grid7.separated' depends on axioms: [propext, Quot.sound]
+NoThreeInLine7.lean:230:5: warning: unused variable `ab`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+NoThreeInLine7.lean:263:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+NoThreeInLine7.lean:270:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Grid7.PaddingGeom.z_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid7.PaddingGeom.all_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid7.BoardBits.absent' depends on axioms: [propext, Quot.sound]
+'Grid7.BoardBits.triples_from' depends on axioms: [propext]
+'Grid7.BoardBits.table_eq' does not depend on any axioms
+'Grid7.BoardBits.z_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid7.BoardBits.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid7.B74Wb595c5553b38aa5ab80dLite.exists_74' depends on axioms: [propext, Classical.choice, Quot.sound]
