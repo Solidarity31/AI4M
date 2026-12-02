@@ -1,12 +1,17 @@
-# A370574: positive square partners under XOR
+# A370574: independent Lean verification
 
 For a positive integer $n$, let $a(n)$ be the least positive integer $k$
 for which $n^2\oplus k^2$ is a positive square, or $-1$ if there is no
 such $k$. Here $\oplus$ denotes bitwise XOR.
 
 **Theorem.** For positive integers $n$, we have $a(n)>0$ if and only if
-$n>2$. This proves the existence conjecture in
-[OEIS A370574](https://oeis.org/A370574).
+$n>2$.
+
+This directory records an independent Lean verification of the existence
+result for [OEIS A370574](https://oeis.org/A370574). The conjecture for
+$n>2$ was previously formalized by
+[@etgbrown in Left to Solve PR #48626](https://github.com/lefttosolve2/open-math-agents/pull/48626),
+merged on November 29, 2026. No priority claim is made here.
 
 ## Proof
 
@@ -56,8 +61,12 @@ files. See [verification.txt](verification.txt) for the recorded check.
 The consecutive-square existence result is recorded in
 [Tsoukalas et al. (2026)](https://arxiv.org/abs/2605.22763v1) with an
 [associated Lean proof](https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/OEIS/A224515_conjecture_existence.lean).
-The deduction here applies that existence result to A370574.
+The proof here uses that existence result to recover A370574. It also
+checks the two exceptional inputs $n=1,2$.
+
+For results on XORs of squares with a fixed gap, see
+[Shifted squares under XOR](../../shifted-squares-xor/README.md).
+
 OpenAI tools assisted with the derivation, the Lean formalization and
 the write-up. The Lean source was checked by the kernel. This record
 does not claim an independent human review.
-

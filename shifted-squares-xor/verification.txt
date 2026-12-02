@@ -1,0 +1,150 @@
+Lean (version 4.34.0-rc2, arm64-apple-darwin24.6.0, commit 6a10ac8c22beadecabdbb0919c2b50214762f91d, Release)
+a95cac3ade7b1d87ecb5c5e2e72f408800724d04
+'ShiftedSquaresXor.step_injective_iff_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftedSquaresXor.even_collision_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftedSquaresXor.even_collisions_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftedSquaresXor.liftResidue_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftedSquaresXor.exact_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftedSquaresXor.inverse_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftedSquaresXor.output_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftedSquaresXor.odd_output_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+{
+  "status": "PASS",
+  "exhaustive_inverse_comparisons": 65536,
+  "steps": "odd h from 1 through 31",
+  "targets": "all integers 0 through 4095",
+  "oracle_image_count": 2428,
+  "large_roundtrip_cases": 64,
+  "large_k_bit_sizes": [
+    16,
+    64,
+    128,
+    256
+  ],
+  "seed": 20261201,
+  "even_collision_formula_cases": 128,
+  "collision_examples": [
+    {
+      "h": 2,
+      "B": 16,
+      "k1": 29,
+      "k2": 33,
+      "target": 136
+    },
+    {
+      "h": 4,
+      "B": 32,
+      "k1": 59,
+      "k2": 65,
+      "target": 536
+    },
+    {
+      "h": 6,
+      "B": 64,
+      "k1": 121,
+      "k2": 129,
+      "target": 1584
+    }
+  ],
+  "h3_examples": [
+    {
+      "h": 3,
+      "target": 5,
+      "preimage": null,
+      "reason": "necessary range condition fails"
+    },
+    {
+      "h": 3,
+      "target": 9,
+      "bits": 4,
+      "even_residue": 0,
+      "numerator": 0,
+      "remainder_mod_h": 0,
+      "signed_root": 0,
+      "preimage": 0
+    },
+    {
+      "h": 3,
+      "target": 13,
+      "bits": 4,
+      "even_residue": 10,
+      "numerator": -2,
+      "remainder_mod_h": 1,
+      "preimage": null,
+      "reason": "divisibility obstruction"
+    },
+    {
+      "h": 3,
+      "target": 17,
+      "bits": 5,
+      "even_residue": 28,
+      "numerator": -12,
+      "remainder_mod_h": 0,
+      "signed_root": -4,
+      "preimage": 1
+    },
+    {
+      "h": 3,
+      "target": 21,
+      "bits": 5,
+      "even_residue": 22,
+      "numerator": 2,
+      "remainder_mod_h": 2,
+      "preimage": null,
+      "reason": "divisibility obstruction"
+    },
+    {
+      "h": 3,
+      "target": 25,
+      "bits": 5,
+      "even_residue": 24,
+      "numerator": 8,
+      "remainder_mod_h": 2,
+      "preimage": null,
+      "reason": "divisibility obstruction"
+    },
+    {
+      "h": 3,
+      "target": 29,
+      "bits": 5,
+      "even_residue": 2,
+      "numerator": 6,
+      "remainder_mod_h": 0,
+      "signed_root": 2,
+      "preimage": 2
+    },
+    {
+      "h": 3,
+      "target": 33,
+      "bits": 6,
+      "even_residue": 4,
+      "numerator": 12,
+      "remainder_mod_h": 0,
+      "signed_root": 4,
+      "preimage": 4
+    },
+    {
+      "h": 3,
+      "target": 45,
+      "bits": 6,
+      "even_residue": 58,
+      "numerator": -18,
+      "remainder_mod_h": 0,
+      "signed_root": -6,
+      "preimage": 3
+    },
+    {
+      "h": 3,
+      "target": 57,
+      "bits": 6,
+      "even_residue": 8,
+      "numerator": 24,
+      "remainder_mod_h": 0,
+      "signed_root": 8,
+      "preimage": 8
+    }
+  ],
+  "scope": "Empirical implementation audit; not a substitute for the universal proofs."
+}
+
+Verification exit status: 0
