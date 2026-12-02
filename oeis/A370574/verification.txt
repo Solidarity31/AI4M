@@ -1,0 +1,12 @@
+Verified source: A370574.lean
+Lean version: 4.34.0-rc2 (commit 6a10ac8c22beadecabdbb0919c2b50214762f91d)
+mathlib revision: a95cac3ade7b1d87ecb5c5e2e72f408800724d04
+Source SHA-256: 5abb20bbaace4b072c7db1f878b31767d3eef85621854f11c9afa395c29cc701
+
+The exact source bytes were checked from an existing checkout of the
+pinned mathlib revision using:
+    lake env lean -j 1 -M 2048 --stdin
+Exit status: 0
+
+'A370574.conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A370574.hasPartner_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
