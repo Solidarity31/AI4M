@@ -1,0 +1,106 @@
+{
+  "schema": "grid7-upper87-public-summary/v1",
+  "claim": {
+    "grid": "integer lattice {0,...,6}^3",
+    "hypothesis": "No three distinct selected points are collinear",
+    "exact_88_excluded": true,
+    "upper_bound": 87,
+    "lower_bound_87_asserted": false,
+    "inference": "If a legal set had >=88 points, any chosen 88-point subset would be legal, contradicting exact88 exclusion."
+  },
+  "proof_type": "computer-assisted, not fully formalized in Lean",
+  "partition": [
+    {
+      "id": "F14",
+      "status": "EXCLUDED_BY_COMPLETE_NATIVE_COMPUTATION",
+      "target_exact_size": 88,
+      "open": 0
+    },
+    {
+      "id": "all_axes_AP13",
+      "status": "EXCLUDED_BY_COMPLETE_NATIVE_COMPUTATION",
+      "target_exact_size": 88,
+      "open": 0
+    },
+    {
+      "id": "exists_APfree_axis",
+      "status": "EXCLUDED_BY_COMPLETE_NATIVE_COMPUTATION",
+      "target_exact_size": 88,
+      "open": 0
+    }
+  ],
+  "ap_free_coverage": {
+    "rank_height_cells": 5862,
+    "canonical_ranks": 1954,
+    "heights": [
+      0,
+      1,
+      2
+    ],
+    "layouts_by_height": {
+      "0": [
+        83,
+        99
+      ],
+      "1": [
+        54,
+        102
+      ],
+      "2": [
+        45,
+        108
+      ]
+    },
+    "second_ids_half_open": [
+      0,
+      15532
+    ],
+    "accepted_batches": 58,
+    "layout_addresses": 182097168,
+    "duplicate_addresses": 0,
+    "missing_addresses": 0,
+    "unaccepted_addresses": 0,
+    "open_addresses": 0,
+    "unknown_or_timeouts": 0,
+    "unprocessed_addresses": 0
+  },
+  "fourteen_point_slice": {
+    "multiple_axes_roots": 4426,
+    "single_axis_blocks": 858,
+    "single_axis_addresses": 8244456,
+    "single_axis_terminal_replays": 698,
+    "single_axis_python_sample": 3329
+  },
+  "all_axes_arithmetic_progression": {
+    "legal_anchor_triples": 1142808,
+    "height_triples": 9,
+    "branches": 10285272
+  },
+  "archive_inventory": [
+    {
+      "file_name": "grid7-u87-final-native-sources-01.zip",
+      "bytes": 366943699,
+      "sha256": "5beae0d711f3ced5ba2cd5906965e34468ad08af9b434cc4079632bce3ec4ad9"
+    },
+    {
+      "file_name": "grid7-u87-final-native-sources-02.zip",
+      "bytes": 394179693,
+      "sha256": "763160b7c9a53a645f80ede9f089436ac072016334ce3cbb13a244974f2e24d9"
+    },
+    {
+      "file_name": "grid7-u87-final-native-sources-03.zip",
+      "bytes": 387983513,
+      "sha256": "3d005c162a3ffe706c72b838b30a2db0706a975e299946bc19454d646c6559c0"
+    },
+    {
+      "file_name": "grid7-u87-final-native-sources-04.zip",
+      "bytes": 354228656,
+      "sha256": "c247ae4ea848902c9bf650e39e7a297896c9d56a81fbc2914f7c3a7e2146c6b5"
+    },
+    {
+      "file_name": "grid7-u87-final-native-proof-replay-index.zip",
+      "bytes": 30147882,
+      "sha256": "e042bf64ac1e567da0159198d340f7b6678868d03c61850253c0bd7ebb0a9405"
+    }
+  ]
+}

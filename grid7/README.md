@@ -6,4 +6,6 @@ Let a(7) be the largest size of a subset of `{0, …, 6}³` with no three collin
 - **Upper bound: a(7) ≤ 89.** Lean verifies this bound for all configurations, with no symmetry assumption. This improves on [Kudriashov and the Athanor lab’s upper bound of 90](https://github.com/iwasborninbali/oeis-A399138/blob/main/README.md).
 - **Computational upper bound: a(7) ≤ 88.** An exact integer computation excludes 89-point configurations. The full Lean formalization of this stronger bound is in progress.
 
-The exact value of a(7) remains open.
+- **Computer-assisted upper bound: a(7) ≤ 87.** A complete integer computation excludes 88-point configurations. See the [proof outline and verification summary](upper-bound/upper87/README.md). This bound has not been fully formalized in Lean.
+
+The bounds are **74 ≤ a(7) ≤ 87**. The exact value remains open.
